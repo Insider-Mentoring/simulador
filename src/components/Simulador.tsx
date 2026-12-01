@@ -202,6 +202,7 @@ export default function Simulador() {
               {!ehEntradaMinima && (
                 <InfoRow label="Desconto aplicado" value={formatBRL(resultado.desconto)} />
               )}
+              <InfoRow label="Valor restante" value={formatBRL(resultado.remanescente)} />
               <InfoRow
                 label={`Parcela do restante (${numParcelas}x)`}
                 value={formatBRL(resultado.parcelaRestante)}
